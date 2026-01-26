@@ -1,0 +1,66 @@
+El atributo class funciona como una lista separada por espacios, por lo tanto <div class="house stark"></div> tiene dos clases: house y stark.
+
+
+
+
+display: flex
+Hace que los hijos directos (.house) se acomoden en fila, uno al lado del otro.
+
+height: 400px
+Le da una altura visible al contenedor. Sin altura, las franjas no “existen” visualmente.
+
+width: 150px
+Define el ancho del contenido, no del elemento total.
+
+min-height: 100vh
+Establece una altura mínima igual a la del viewport, pero permite que el contenedor crezca si el contenido lo necesita. (LO pone en el tamaño de la ventana).
+
+height: 100vh
+Fija la altura del contenedor exactamente al alto de la ventana del navegador.
+
+max-width: 100%
+Evita que la imagen sea más ancha que su contenedor (.got).
+
+height: auto
+Mantiene la proporción del logo.
+
+height: auto
+La altura del contenedor se calcula en función del contenido real que tenga.
+
+background-image
+La imagen forma parte del fondo del elemento y solo existe dentro de su caja.
+
+background-size: cover
+La imagen de fondo se escala para cubrir toda la caja, aunque se recorte.
+
+background-position: center
+Centra la imagen de fondo dentro del elemento.
+
+<img>
+Inserta una imagen como contenido del documento, con tamaño propio.
+
+padding
+Agrega espacio interno entre el contenido y el borde del elemento.
+
+border
+Agrega un borde visible alrededor del padding y el contenido.
+
+margin
+Agrega espacio externo entre el elemento y los demás elementos.
+
+box-sizing: content-box
+El ancho y alto solo aplican al contenido; padding y border se suman después.
+
+box-sizing: border-box
+El ancho y alto incluyen padding y border; el contenido se ajusta para entrar.
+
+
+position: absolute
+Saca al elemento del flujo normal del documento.
+Deja de ocupar espacio y puede posicionarse libremente.
+
+top: 50%
+Coloca el borde superior del elemento al 50% de la altura del contenedor de referencia.
+
+left: 50%
+Coloca el borde izquierdo del elemento al 50% del ancho del contenedor de referencia.
