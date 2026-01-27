@@ -1,14 +1,73 @@
 .got {
     display: flex;
-    height: 400px;
+    height: 1000px;
     position: relative;
 }
 
-.logo {
+.logo-wrapper {
     position: absolute;
-    top: 50%;
+    top: 0;
     left: 50%;
-    transform: translate(-50%, -50%);
-    max-width: 50%;
+    transform: translateX(-50%);
+
+    width: 1700px;
+    height: 150px;
+    padding: 90px 100px 80px 100px;
+
+    background: radial-gradient(
+            ellipse at center,
+            rgb(255, 255, 255) 10%,
+            rgba(246, 232, 208, 0.78) 40%,
+            rgba(255, 255, 255, 0) 68%
+    );
+}
+
+.logo {
+    display: block;
+    margin: 0 auto;
+    max-width: 60vw;
+    width: 100%;
     height: auto;
 }
+
+
+.house {
+    flex: 1;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+}
+
+.stark {
+    background-image: url("Imagenes/Casa_Stark_escudo.jpg");
+}
+
+.baratheon {
+    background-image: url("Imagenes/Casa_Baratheon_escudo.jpg");
+}
+
+.connington {
+    background-image: url("Imagenes/Casa_Conninton_escudo.jpg");
+}
+
+.greyjoy {
+    background-image: url("Imagenes/Casa_GreyJoy_escudo.jpg");
+}
+
+.targaryen {
+    background-image: url("Imagenes/Casa_Targaryen_escudo.jpg");
+}
+
+.lannister {
+    background-image: url("Imagenes/Casa_Lannister_escudo.jpg");
+}
+
+.tully {
+    background-image: url("Imagenes/Casa_Tully_escudo.jpg");
+}
+
+.martell {
+    background-image: url("Imagenes/Casa_Martell_escudo.jpg");
+}
+
